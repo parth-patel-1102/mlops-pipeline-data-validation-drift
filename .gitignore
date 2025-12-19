@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pkl
+*.joblib
+*.env
+.env
+.venv/
+venv/
+data/
+artifacts/
+mlruns/
+logs/
+
